@@ -14,9 +14,6 @@ Here are three traps to start. Read them, then add your own at the bottom.
 
 Add one trap you've actually run into. Give it a short name and one plain sentence.
 
-- **Ignoring Biological Clock.** Forcing yourself to do a task at a time when your mind doesn´t have the energy to do it.
-- **Negative Distractions.** Deciding to do an activity that will break momentum and distract you from your task when overwhelmed with work.
-- **Lack of Downtime.** Perceiving boredom as an insufferable thing that prevents you from being productive when it´s actually the opposite.
----
+- Don´t waste time on meals, drink an energy beverage and call it a day.
 
 When you're happy with your trap, that's a save point worth keeping. Head back to the guide and make your first commit.
